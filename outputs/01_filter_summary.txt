@@ -1,0 +1,19 @@
+01 FILTER AND SAMPLE - SUMMARY
+Settings: online channel=2, cutoff=2019-12-31, sample=250,000 customers, seed=42
+
+Funnel:
+  All rows in transactions file                               31,788,324
+  Online only (channel 2)                                     22,379,862
+  Online, up to 2019-12-31                                    14,375,935
+  Eligible customers (>=1 online purchase in window)             860,945
+  Sampled customers                                              250,000
+  Rows kept for sampled customers (final sample)               4,181,114
+
+Date range of sample: 2018-09-20 to 2019-12-31
+Purchases per customer: mean 16.7, median 7
+Distinct articles in sample: 68,581
+Planning split at 2019-11-15: train rows 3,827,954; test rows 353,160; test customers 67,650 (with history 53,239, new 14,411)
+Largest monthly share difference sample vs full online data: 0.05 pp
+Age mean eligible 36.38 vs sample 36.42
+
+Files saved in data/processed: articles_clean.parquet, articles_sample.parquet, customer_id_map.parquet, customers_clean.parquet, customers_sample.parquet, interactions_clean.parquet, transactions_online_sample.parquet

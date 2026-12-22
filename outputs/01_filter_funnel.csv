@@ -1,0 +1,7 @@
+stage,count,count_formatted
+All rows in transactions file,31788324,"31,788,324"
+Online only (channel 2),22379862,"22,379,862"
+"Online, up to 2019-12-31",14375935,"14,375,935"
+Eligible customers (>=1 online purchase in window),860945,"860,945"
+Sampled customers,250000,"250,000"
+Rows kept for sampled customers (final sample),4181114,"4,181,114"

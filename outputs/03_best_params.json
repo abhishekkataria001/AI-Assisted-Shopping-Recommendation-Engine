@@ -1,0 +1,6 @@
+{
+  "lookback": 240,
+  "cand_days": 14,
+  "half_life": 14,
+  "alpha": 0.02
+}

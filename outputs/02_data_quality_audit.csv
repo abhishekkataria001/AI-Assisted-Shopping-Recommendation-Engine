@@ -1,0 +1,12 @@
+check,result,action
+Rows,"4,181,114",
+Date range,2018-09-20 to 2019-12-31,
+Missing values (any column),0,none to fix
+Rows with price <= 0,0,none to fix
+Price: min / median / max (H&M-scaled),0.00002 / 0.02541 / 0.59153,"plausible range, no cleaning"
+"Exact duplicate rows (same customer, article, day, price)","518,752 (12.4%)",= several units bought together
+Rows sharing customer + article + day,"551,996 (13.2%)",collapse into one interaction with a quantity
+Article IDs not found in articles table,0,none to fix
+Customer codes not found in customers table,0,none to fix
+Customers with missing age,"3,213 (1.29%)",keep as 'Unknown' age band
+Customers with missing club status,"1,659",keep as 'UNKNOWN'

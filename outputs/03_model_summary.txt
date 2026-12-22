@@ -1,0 +1,54 @@
+03 MODELS AND EVALUATION - SUMMARY
+Chosen settings (tuned on 2019-11-01 to 2019-11-14): {'lookback': 240, 'cand_days': 14, 'half_life': 14, 'alpha': 0.02}
+Task: 12 recommendations per customer per week, never an already-owned article.
+
+HOLIDAY TEST | returning customers (74,275 customer-weeks)
+   A: last week's best-sellers              hit-rate 5.91% [5.73%, 6.08%]   MAP@12 0.0071
+   B: last year's holiday best-sellers      hit-rate 2.54% [2.42%, 2.65%]   MAP@12 0.0022
+   Item-CF only                             hit-rate 5.52% [5.36%, 5.69%]   MAP@12 0.0102
+   Main: item-CF + recent popularity        hit-rate 6.75% [6.57%, 6.94%]   MAP@12 0.0113
+
+HOLIDAY TEST | new customers (14,411 customer-weeks)
+   A: last week's best-sellers              hit-rate 4.59% [4.26%, 4.95%]   MAP@12 0.0076
+   B: last year's holiday best-sellers      hit-rate 2.48% [2.21%, 2.73%]   MAP@12 0.0026
+   Item-CF only                             hit-rate 4.60% [4.27%, 4.94%]   MAP@12 0.0077
+   Main: item-CF + recent popularity        hit-rate 4.59% [4.26%, 4.95%]   MAP@12 0.0076
+
+HOLIDAY TEST | all customers (88,686 customer-weeks)
+   A: last week's best-sellers              hit-rate 5.70% [5.54%, 5.85%]   MAP@12 0.0072
+   B: last year's holiday best-sellers      hit-rate 2.53% [2.42%, 2.63%]   MAP@12 0.0023
+   Item-CF only                             hit-rate 5.37% [5.22%, 5.51%]   MAP@12 0.0098
+   Main: item-CF + recent popularity        hit-rate 6.40% [6.24%, 6.56%]   MAP@12 0.0107
+
+NON-HOLIDAY COMPARISON | returning customers (72,681 customer-weeks)
+   A: last week's best-sellers              hit-rate 6.14% [5.98%, 6.33%]   MAP@12 0.0052
+   Item-CF only                             hit-rate 5.51% [5.34%, 5.69%]   MAP@12 0.0097
+   Main: item-CF + recent popularity        hit-rate 6.88% [6.69%, 7.08%]   MAP@12 0.0106
+
+NON-HOLIDAY COMPARISON | new customers (12,850 customer-weeks)
+   A: last week's best-sellers              hit-rate 4.89% [4.48%, 5.25%]   MAP@12 0.0053
+   Item-CF only                             hit-rate 4.83% [4.43%, 5.20%]   MAP@12 0.0053
+   Main: item-CF + recent popularity        hit-rate 4.89% [4.48%, 5.25%]   MAP@12 0.0053
+
+NON-HOLIDAY COMPARISON | all customers (85,531 customer-weeks)
+   A: last week's best-sellers              hit-rate 5.95% [5.79%, 6.10%]   MAP@12 0.0052
+   Item-CF only                             hit-rate 5.41% [5.24%, 5.56%]   MAP@12 0.0091
+   Main: item-CF + recent popularity        hit-rate 6.58% [6.42%, 6.75%]   MAP@12 0.0098
+
+ROBUSTNESS (holiday test, returning customers)
+   A: last week's best-sellers              share of hits that are another colour of an owned design: 6.4%
+   B: last year's holiday best-sellers      share of hits that are another colour of an owned design: 18.2%
+   Item-CF only                             share of hits that are another colour of an owned design: 53.2%
+   Main: item-CF + recent popularity        share of hits that are another colour of an owned design: 43.2%
+   A (new designs only)                                    hit-rate 5.63% [5.45%, 5.80%]  MAP@12 0.0066
+   Main (new designs only)                                 hit-rate 6.25% [6.08%, 6.43%]  MAP@12 0.0079
+   difference: Main minus A (new designs only)             hit-rate +0.62 pp [+0.48, +0.75]
+
+PAIRED DIFFERENCES (returning customers)
+   holiday test             Main: item-CF + recent popularity  minus  A: last week's best-sellers            hit-rate +0.84 pp [+0.64, +1.05]  (+14.2%)
+   holiday test             Item-CF only  minus  A: last week's best-sellers                                 hit-rate -0.39 pp [-0.61, -0.17]  (-6.7%)
+   holiday test             Main: item-CF + recent popularity  minus  Item-CF only                           hit-rate +1.23 pp [+1.13, +1.34]  (+22.4%)
+   holiday test             Main: item-CF + recent popularity  minus  B: last year's holiday best-sellers    hit-rate +4.22 pp [+4.03, +4.43]  (+166.3%)
+   non-holiday comparison   Main: item-CF + recent popularity  minus  A: last week's best-sellers            hit-rate +0.75 pp [+0.54, +0.95]  (+12.2%)
+   non-holiday comparison   Item-CF only  minus  A: last week's best-sellers                                 hit-rate -0.62 pp [-0.85, -0.41]  (-10.1%)
+   non-holiday comparison   Main: item-CF + recent popularity  minus  Item-CF only                           hit-rate +1.37 pp [+1.25, +1.48]  (+24.8%)

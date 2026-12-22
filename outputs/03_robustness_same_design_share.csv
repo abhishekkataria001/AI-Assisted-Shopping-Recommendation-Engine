@@ -1,0 +1,5 @@
+model,hits,hits_same_design,slots,slots_same_design,share of hits that are another colour of an owned design,share of all 12 slots that are another colour of an owned design
+A: last week's best-sellers,4735,304,891300,12808,0.06420274551214361,0.014370021317177156
+B: last year's holiday best-sellers,2068,376,891300,32058,0.18181818181818182,0.035967687647256816
+Item-CF only,4611,2454,891300,225374,0.5322055953155498,0.2528598676091103
+Main: item-CF + recent popularity,5601,2417,891300,198023,0.4315300839135869,0.22217323011331763

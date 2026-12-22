@@ -1,0 +1,39 @@
+Customer 237999 (age band 25-34)
+  recently bought:
+     - Juan lace strap top, Green (Top)
+     - Juan lace strap top, Dark Orange (Top)
+     - S Gigi Brief, White (Swimwear bottom)
+     - Lazer Razer Brief, White (Swimwear bottom)
+  top-5 recommendations:
+     - Lazer Razer Balconette, White (Bikini top)
+     - Call Me Triangle Top, White (Bikini top)
+     - Timeless Midrise Brief, White (Swimwear bottom)
+     - Simple as that Cheeky Tanga, White (Swimwear bottom)
+     - Lazer Razer Brief, White (Swimwear bottom)   <-- bought that week
+
+Customer 161708 (age band 16-24)
+  recently bought:
+     - Rachel LS TVP, Dark Red (Sweater)
+     - CINNA BAKERBOY CAP, Black (Cap/peaked)
+     - OPEN (softbra lace), White (Bra)
+     - Mom Fit Ultra HW, Blue (Trousers)
+  top-5 recommendations:
+     - Perrie Slim Mom Denim TRS, Blue (Trousers)
+     - CINNA BAKERBOY CAP, Black (Cap/peaked)
+     - Jade HW Skinny Denim TRS, Black (Trousers)
+     - Rachel LS TVP, Black (Sweater)
+     - Rachel LS TVP, Dark Blue (Sweater)
+  (a further 1 hit(s) lower in the 12)
+
+Customer 179646 (age band 55-64)
+  recently bought:
+     - Cayenne highwaist (1), Black (Underwear bottom)
+     - Piper highwaist keyhole P6, Black (Underwear bottom)
+     - Santa highwaist with bow, Black (Underwear bottom)
+  top-5 recommendations:
+     - Piper push bralette lacing, Black (Bra)
+     - Tie Basic Solid Wide, Yellowish Brown (Tie)
+     - Santa highwaist with bow, Dark Red (Underwear bottom)
+     - Cayenne highwaist (1), Dark Red (Underwear bottom)
+     - LOGG beanie LATE, Dark Blue (Hat/beanie)
+  (a further 1 hit(s) lower in the 12)

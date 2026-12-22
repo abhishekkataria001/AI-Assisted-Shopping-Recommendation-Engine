@@ -1,0 +1,10 @@
+check,value
+Training interactions (before 15 Nov 2019),"3,321,799"
+Test interactions (15 Nov - 31 Dec 2019),"307,319"
+Customers buying in test window,"67,650"
+  ...with earlier history (can be personalised),"53,239 (78.7%)"
+  ...new customers (cold start),"14,411 (21.3%)"
+Test interactions on an article already bought in training,86.0%
+Test interactions on an article first sold on/after 1 Sep 2019,52.0%
+Test interactions on an article also bought in Holiday 2018,17.0%
+Test interactions where the customer already bought that exact article,2.3%

@@ -1,0 +1,56 @@
+window,week_start,model,distinct_articles
+holiday test,2019-11-15,A: last week's best-sellers,16
+holiday test,2019-11-15,B: last year's holiday best-sellers,18
+holiday test,2019-11-15,Item-CF only,11682
+holiday test,2019-11-15,Main: item-CF + recent popularity,11283
+holiday test,2019-11-22,A: last week's best-sellers,17
+holiday test,2019-11-22,B: last year's holiday best-sellers,20
+holiday test,2019-11-22,Item-CF only,11619
+holiday test,2019-11-22,Main: item-CF + recent popularity,11318
+holiday test,2019-11-29,A: last week's best-sellers,17
+holiday test,2019-11-29,B: last year's holiday best-sellers,20
+holiday test,2019-11-29,Item-CF only,12514
+holiday test,2019-11-29,Main: item-CF + recent popularity,12281
+holiday test,2019-12-06,A: last week's best-sellers,18
+holiday test,2019-12-06,B: last year's holiday best-sellers,20
+holiday test,2019-12-06,Item-CF only,12718
+holiday test,2019-12-06,Main: item-CF + recent popularity,12270
+holiday test,2019-12-13,A: last week's best-sellers,17
+holiday test,2019-12-13,B: last year's holiday best-sellers,20
+holiday test,2019-12-13,Item-CF only,12610
+holiday test,2019-12-13,Main: item-CF + recent popularity,12426
+holiday test,2019-12-20,A: last week's best-sellers,16
+holiday test,2019-12-20,B: last year's holiday best-sellers,19
+holiday test,2019-12-20,Item-CF only,11047
+holiday test,2019-12-20,Main: item-CF + recent popularity,10517
+holiday test,2019-12-27,A: last week's best-sellers,15
+holiday test,2019-12-27,B: last year's holiday best-sellers,18
+holiday test,2019-12-27,Item-CF only,10063
+holiday test,2019-12-27,Main: item-CF + recent popularity,9249
+non-holiday comparison,2019-09-15,A: last week's best-sellers,17
+non-holiday comparison,2019-09-15,Item-CF only,11751
+non-holiday comparison,2019-09-15,Main: item-CF + recent popularity,11250
+non-holiday comparison,2019-09-22,A: last week's best-sellers,16
+non-holiday comparison,2019-09-22,Item-CF only,12251
+non-holiday comparison,2019-09-22,Main: item-CF + recent popularity,11982
+non-holiday comparison,2019-09-29,A: last week's best-sellers,17
+non-holiday comparison,2019-09-29,Item-CF only,13107
+non-holiday comparison,2019-09-29,Main: item-CF + recent popularity,12603
+non-holiday comparison,2019-10-06,A: last week's best-sellers,16
+non-holiday comparison,2019-10-06,Item-CF only,13668
+non-holiday comparison,2019-10-06,Main: item-CF + recent popularity,12979
+non-holiday comparison,2019-10-13,A: last week's best-sellers,16
+non-holiday comparison,2019-10-13,Item-CF only,12750
+non-holiday comparison,2019-10-13,Main: item-CF + recent popularity,11805
+non-holiday comparison,2019-10-20,A: last week's best-sellers,17
+non-holiday comparison,2019-10-20,Item-CF only,12255
+non-holiday comparison,2019-10-20,Main: item-CF + recent popularity,11599
+non-holiday comparison,2019-10-27,A: last week's best-sellers,16
+non-holiday comparison,2019-10-27,Item-CF only,11183
+non-holiday comparison,2019-10-27,Main: item-CF + recent popularity,10669
+tuning (in-sample),2019-11-01,A: last week's best-sellers,16
+tuning (in-sample),2019-11-01,Item-CF only,11723
+tuning (in-sample),2019-11-01,Main: item-CF + recent popularity,11319
+tuning (in-sample),2019-11-08,A: last week's best-sellers,17
+tuning (in-sample),2019-11-08,Item-CF only,11897
+tuning (in-sample),2019-11-08,Main: item-CF + recent popularity,11230

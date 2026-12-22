@@ -1,0 +1,19 @@
+02 CLEANING AND EDA - SUMMARY
+Rows in sample: 4,181,114 -> interactions after collapsing repeats: 3,629,118
+Customers: 250,000 | articles bought: 68,581
+Weekly interactions: holiday windows 39,556 vs rest 54,477
+Customers with one purchase day: 40.7% | median items per customer: 6
+Repeat purchase of same article: 4.6% of customer-article pairs
+Top 1% of articles = 16.0% of interactions; articles with <5 interactions: 27.3%
+Holiday 2018 vs 2019 product-type mix correlation: 0.985 (rank correlation 0.917)
+
+Holiday test window checks:
+  Training interactions (before 15 Nov 2019)                                  3,321,799
+  Test interactions (15 Nov - 31 Dec 2019)                                    307,319
+  Customers buying in test window                                             67,650
+    ...with earlier history (can be personalised)                             53,239 (78.7%)
+    ...new customers (cold start)                                             14,411 (21.3%)
+  Test interactions on an article already bought in training                  86.0%
+  Test interactions on an article first sold on/after 1 Sep 2019              52.0%
+  Test interactions on an article also bought in Holiday 2018                 17.0%
+  Test interactions where the customer already bought that exact article      2.3%
